@@ -1,10 +1,7 @@
-# Python-generated files
+logs/
+target/
+dbt_packages/
 __pycache__/
-*.py[oc]
-build/
-dist/
-wheels/
-*.egg-info
-
-# Virtual environments
-.venv
+.vscode/
+dbt_learning/profiles copy.yml
+dbt_learning/profiles.yml
