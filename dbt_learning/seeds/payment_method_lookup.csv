@@ -1,0 +1,6 @@
+payment_method,payment_category,is_digital
+Cash,Physical,No
+Credit Card,Card,Yes
+Debit Card,Card,Yes
+UPI,Digital Wallet,Yes
+Gift Card,Card,No
